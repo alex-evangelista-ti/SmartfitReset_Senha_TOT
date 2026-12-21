@@ -1,18 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://yt3.googleusercontent.com/zZbulnVXUKQuXvBvf3__uNtY6YzqkCAOLy510EX1AlecihVaCSLVU-Bgnos41w6R12P1r3Pl5HI=s900-c-k-c0x00ffffff-no-rj" />
-</div>
+# Reset de Senha — TOT
 
-# Deploy
+Reimaginação do processo de reset de senha focada em quem tem pouco conhecimento de tecnologia: um fluxo guiado, em linguagem simples, para o usuário conseguir redefinir a senha sem travar e sem precisar abrir chamado.
 
- https://smartfit-cache-manager-437379362061.us-east1.run.app/
+## Por que existe
+Reset de senha é um dos motivos mais comuns de contato com o suporte — e um dos mais frustrantes para quem não tem familiaridade com tecnologia. Este projeto redesenha essa jornada pensando no usuário final: poucos passos, instruções claras e linguagem acessível.
 
-## Run Locally
+## O que ele faz
+- Guia o usuário pelo processo de redefinição de senha passo a passo
+- Usa linguagem simples, sem termos técnicos
+- Reduz chamados repetitivos de senha para a operação de suporte
 
-**Prerequisites:**  Node.js
+**Demo:** https://smartfit-cache-manager-437379362061.us-east1.run.app/
 
+## Tecnologias
+TypeScript, React, Vite e Tailwind CSS.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Como rodar localmente
+Pré-requisito: Node.js.
+
+```bash
+npm install
+npm run dev
+```
+
+## Contexto
+Projeto ligado à minha atuação com IAM e gestão de acessos: além de resolver o chamado, melhorar o processo para o chamado nem precisar existir.
+
+Autor: [Alex Evangelista](https://github.com/alex-evangelista-ti) · [LinkedIn](https://www.linkedin.com/in/alex-evangelista-ti/)
