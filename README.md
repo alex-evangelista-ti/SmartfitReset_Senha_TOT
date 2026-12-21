@@ -10,8 +10,6 @@ Reset de senha é um dos motivos mais comuns de contato com o suporte — e um d
 - Usa linguagem simples, sem termos técnicos
 - Reduz chamados repetitivos de senha para a operação de suporte
 
-**Demo:** https://smartfit-cache-manager-437379362061.us-east1.run.app/
-
 ## Tecnologias
 TypeScript, React, Vite e Tailwind CSS.
 
